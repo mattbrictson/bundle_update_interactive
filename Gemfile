@@ -13,7 +13,7 @@ gem "observer"
 gem "openssl"
 gem "rake", "~> 13.0"
 gem "vcr", "~> 6.2"
-gem "webmock", "~> 3.23"
+gem "webmock", "~> 4.0"
 
 if RUBY_VERSION >= "3.3"
   gem "rubocop", "1.93.0"
