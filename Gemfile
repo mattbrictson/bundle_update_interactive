@@ -4,7 +4,7 @@ source "https://rubygems.org"
 gemspec
 
 gem "cgi" # Needed for vcr on Ruby 3.5+
-gem "factory_bot", "~> 6.6.0"
+gem "factory_bot", "~> 6.7.0"
 gem "irb"
 gem "megatest", "~> 0.11.0"
 gem "minitest-snapshots", "~> 1.1"
